@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Food Lover</title>
+    <!-- links -->
+    <!-- link google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,100..1000;1,200..1000&family=Quicksand:wght@500&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- link google fonts end -->
+    <!-- link font awesome -->
+    <link rel="stylesheet"
+    href=https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css
+    integrity="sha512 iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASoz
+    pmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous"
+    referrerpolicy="no-referrer"/>
+    <!-- link font awesome end -->
+    <!-- link favicon -->
+    <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon" />
+    <!-- link favicon end -->
+    <!-- link css -->
+    <link rel="stylesheet" href="CSS/style.css" />
+    <link rel="stylesheet" href="CSS/media.css" />
+    <!-- link css end -->
+    <!-- links end -->
+  </head>
+  <body>
+    <!-- link JS -->
+    <script src="JS/main.js"></script>
+    <!-- link JS end -->
+    <!-- Header -->
+    <header>
+      <div class="layer">
+        <!-- nav -->
+        <nav>
+          <div class="container">
+            <div class="logo">
+              <a href="index.html">
+                <img src="images/logo.png" alt="Food-Lover-Logo" />
+              </a>
+            </div>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#menu">Menu</a></li>
+              <li><a href="#gallery">Gallery</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+        </nav>
+        <!-- nav end -->
+        <!-- main-content -->
+        <div class="main-content">
+          <h1>Welcome To <span>Food Lover</span> Restaurant</h1>
+          <p>Here you can find Most delaicious food in the world</p>
+          <a href="#">Book a table</a>
+        </div>
+        <!-- main-content end -->
+      </div>
+    </header>
+    <!-- Header end -->
+    <!-- main -->
+    <main>
+      <!-- about -->
+      <section id="about">
+        <div class="container">
+          <div class="text">
+            <h2>The Food Lover history</h2>
+            <p>More than 25+ years of experience</p>
+          </div>
+          <div class="about-info">
+            <div class="about-content">
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                Consequuntur, quibusdam saepe natus numquam dolorum aliquam
+                ducimus molestias tenetur? Quaerat, atque blanditiis. Debitis
+                voluptatem sequi quibusdam nihil eveniet obcaecati soluta rem.
+                <br />
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                Quaerat nesciunt aspernatur earum sequi consequatur, quasi iste
+                quod nam esse adipisci neque commodi voluptate deserunt
+                architecto rerum. Blanditiis labore sed sapiente.
+              </p>
+              <a href="#">LEARN MORE</a>
+            </div>
+            <div class="about-imgs">
+              <img src="images/about_img.png" alt="About-Food-Lover" />
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- about end -->
+      <!-- special-offers -->
+      <div id="special-offers">
+        <div class="text">
+          <h2>Our Special Offers</h2>
+          <p>More than 25+ years of experience</p>
+        </div>
+        <div class="container-1">
+          <i class="fa-solid fa-caret-left" id="prev"></i>
+          <div class="slider">
+            <div class="slides">
+              <!-- <div class="offers"> -->
+              <div class="offer">
+                <img src="images/offer1.png" alt="offer-1" />
+                <h3>Quattro Pasta</h3>
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                  Numquam, expedita!
+                </p>
+                <p><del>$55.00</del> <span class="primary">$18.00</span></p>
+              </div>
+              <div class="offer offer2">
+                <img src="images/offer2.png" alt="offer-1" />
+                <h3>Vegertarian Pasta</h3>
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                  Numquam, expedita!
+                </p>
+                <p><del>$55.00</del> <span class="primary">$18.00</span></p>
+              </div>
+              <div class="offer">
+                <img src="images/offer3.png" alt="offer-1" />
+                <h3>Gluten-Free Pasta</h3>
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                  Numquam, expedita!
+                </p>
+                <p><del>$55.00</del> <span class="primary">$18.00</span></p>
+              </div>
+              <!-- </div> -->
+            </div>
+          </div>
+          <i class="fa-solid fa-caret-right" id="next"></i>
+        </div>
+      </div>
+      <!-- special-offers end -->
+      <section id="menu">
+        <div class="text">
+          <h2>Our special Menu</h2>
+          <p>Order two and get third for free</p>
+        </div>
+        <div class="menu-items">
+          <div class="menu-items-left">
+            <script>
+              for (let x = 0; x < 6; x++) {
+                document.writeln(`
+            <div class="item">
+              <img src="${menuItems[x].img}" alt="${menuItems[x].name}">
+              <div class="item-discrip">
+                <div class="item-info">
+                    <h3>${menuItems[x].name}</h3>
+                    <p><span class="primary">${menuItems[x].prise}</span></p>
+                </div>
+                <div class="line"></div>
+                  <p>
+                    ${menuItems[x].discreption}
+                  </p>
+              </div>
+            </div>
+            `);
+              }
+            </script>
+          </div>
+          <div class="menu-items-right">
+            <script>
+              for (let x = 6; x < 12; x++) {
+                document.writeln(`
+            <div class="item">
+              <img src="${menuItems[x].img}" alt="${menuItems[x].name}">
+              <div class="item-discrip">
+                <div class="item-info">
+                    <h3>${menuItems[x].name}</h3>
+                    <p><span class="primary">${menuItems[x].prise}</span></p>
+                </div>
+                <div class="line"></div>
+                  <p>
+                    ${menuItems[x].discreption}
+                  </p>
+              </div>
+            </div>
+            `);
+              }
+            </script>
+          </div>
+        </div>
+        <div class="button">
+          <a href="#">EXPLORE FULL MENU</a>
+        </div>
+      </section>
+      <!-- menu end -->
+      <!-- time-table -->
+      <div class="time-table">
+        <div class="container">
+          <div class="time-table-item">
+            <img src="images/breckfastIcon.png" alt="breckfast-Icon" />
+            <h3>Breckfast</h3>
+            <p>8:00 am to 10:00 am</p>
+          </div>
+          <div class="time-table-item">
+            <img src="images/lunchIcon.png" alt="lunch-Icon" />
+            <h3>Lunch</h3>
+            <p>4:00 pm to 7:00 pm</p>
+          </div>
+          <div class="time-table-item">
+            <img src="images/dinnerIcon.png" alt="dinner-Icon" />
+            <h3>Dinner</h3>
+            <p>9:00 pm to 1:00 Am</p>
+          </div>
+          <div class="time-table-item">
+            <img src="images/dessertIcon.png" alt="dessert-Icon" />
+            <h3>Dessert</h3>
+            <p>All day</p>
+          </div>
+        </div>
+      </div>
+      <!-- time-table end -->
+      <!-- gallery -->
+      <section id="gallery">
+        <div class="text">
+          <h2>Our Food Gallery</h2>
+        </div>
+        <div class="container-1">
+          <div class="imgs">
+            <div class="img">
+              <img src="images/gallery1.jpeg" alt="img-1" />
+            </div>
+            <div class="img">
+              <img src="images/gallery2.jpeg" alt="img-2" />
+            </div>
+            <div class="img">
+              <img src="images/gallery3.jpeg" alt="img-3" />
+            </div>
+            <div class="img">
+              <img src="images/gallery4.jpeg" alt="img-4" />
+            </div>
+            <div class="img">
+              <img src="images/gallery5.jpeg" alt="img-5" />
+            </div>
+            <div class="img">
+              <img src="images/gallery6.jpeg" alt="img-6" />
+            </div>
+          </div>
+        </div>
+        <div class="popup" id="popup">
+          <i class="fa-solid fa-xmark" id="g-close"></i>
+          <i class="fa-solid fa-caret-left" id="g-prev"></i>
+          <img src="" alt="" id="popup-img" />
+          <i class="fa-solid fa-caret-right" id="g-next"></i>
+        </div>
+      </section>
+      <!-- gallery end -->
+      <!-- contact -->
+      <section id="contact">
+        <div class="container-2">
+          <div class="contact-info">
+            <div class="item-1">
+              <h3>Address</h3>
+              <p>
+                <i class="fa-solid fa-location-dot"></i>
+                123 Street, New York, USA
+              </p>
+              <p>
+                <i class="fa-solid fa-phone"></i>
+                Phone: 123456789
+              </p>
+              <p>
+                <i class="fa-regular fa-envelope"></i>
+                Email: support@foodlover.com
+              </p>
+            </div>
+            <div class="item-1">
+              <h3>Working Hours</h3>
+              <p>8:00 am to 11:00 pm on Weekdays</p>
+              <p>11:00 am to 1:00 Am on Weekends</p>
+            </div>
+            <div class="item-2">
+              <h3>Follow Us</h3>
+              <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#"><i class="fa-brands fa-twitter"></i></a>
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+          </div>
+          <form class="contact-form" id="form">
+            <input type="text" placeholder="Full Name" id="name" />
+            <p id="name-valid"></p>
+            <input type="text" placeholder="Email Address" id="email" />
+            <p id="email-valid"></p>
+            <input type="text" placeholder="Subject" id="subject" />
+            <p id="subject-valid"></p>
+            <textarea
+              placeholder="Message"
+              rows="5"
+              id="message"
+              maxlength="101"
+            ></textarea>
+            <p id="message-valid"></p>
+            <div>
+              <button class="btn" type="submit">Send Message</button>
+            </div>
+          </form>
+        </div>
+      </section>
+      <!-- contact end -->
+    </main>
+    <!-- main end -->
+    <!-- footer -->
+    <footer>
+      <p>
+        Copyright &copy; 2023 All Right Reserved | Designed by
+        <a href="https://www.facebook.com/share/17g4vVRrDG/" target="_blank">
+          <b>M O W A E L</b><a
+        >
+      </p>
+    </footer>
+    <!-- footer end -->
+    <!-- link JS -->
+    <script src="JS/functions.js"></script>
+    <!-- link JS end -->
+  </body>
+</html>

@@ -1,0 +1,139 @@
+@media (max-width: 800px) {
+  nav .container {
+    flex-direction: column;
+  }
+  nav ul {
+    gap: 15px;
+    padding-bottom: 20px;
+  }
+  .main-content h1 {
+    font-size: 30px;
+  }
+  .menu-items {
+    width: 85%;
+    flex-direction: column;
+    gap: 0;
+  }
+  .menu-items-left,
+  .menu-items-right {
+    width: 100%;
+  }
+  .about-info {
+    flex-direction: column;
+  }
+  .about-content {
+    width: 100%;
+  }
+  .about-imgs {
+    width: 100%;
+  }
+  .offers {
+    flex-direction: column;
+  }
+  .offer img {
+    width: 50%;
+  }
+  .time-table {
+    background-size: cover;
+  }
+  .time-table .container {
+    flex-direction: column;
+  }
+  #gallery .imgs {
+    width: 90%;
+  }
+}
+@media (max-width: 600px) {
+  /* header */
+  nav .container {
+    flex-direction: column;
+  }
+  nav ul {
+    gap: 10px;
+    padding-bottom: 20px;
+  }
+  nav ul li a {
+    font-size: 12px;
+  }
+  .main-content h1 {
+    font-size: 25px;
+  }
+  .main-content p {
+    font-size: 14px;
+  }
+  .main-content a {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+  /* header end */
+  /* about */
+  .about-info {
+    flex-direction: column;
+  }
+  .about-content {
+    width: 100%;
+  }
+  .about-imgs {
+    width: 100%;
+    display: none;
+  }
+  /* about end */
+  /* offers */
+  .offers {
+    flex-direction: column;
+  }
+  /* offers end */
+  /* menu */
+  .menu-items {
+    width: 90%;
+    flex-direction: column;
+    gap: 0;
+  }
+  .menu-items-left,
+  .menu-items-right {
+    width: 100%;
+  }
+  /* menu end */
+  /* popup */
+  #popup-img {
+    width: 100%;
+  }
+  #g-next {
+    position: absolute;
+    top: 47%;
+    right: 25px;
+  }
+  #g-prev {
+    position: absolute;
+    top: 47%;
+    left: 25px;
+  }
+  /* popup end */
+  /* time table */
+  .time-table {
+    background-size: cover;
+  }
+  .time-table .container {
+    flex-direction: column;
+  }
+  .time-table-item {
+    width: 100%;
+  }
+  /* time table end */
+  /* contact */
+  #contact .container-1,
+  .container-2 {
+    flex-direction: column;
+  }
+  .contact-form,
+  .contact-info {
+    width: 100%;
+  }
+  footer p {
+    font-size: 10px;
+  }
+  footer p b {
+    font-size: 12px;
+  }
+  /* contact end */
+}
